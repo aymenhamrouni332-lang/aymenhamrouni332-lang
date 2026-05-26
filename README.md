@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there! 👋 I'm Aymen Hamrouni
 
-<!--
-**aymenhamrouni332-lang/aymenhamrouni332-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate developer with a strong academic and professional background in **AI, Data Science, and Big Data**. 
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📊 AI & Data Science
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+#### 🌐 Web Development
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+![Aymen's Stats](https://github-readme-stats.vercel.app/api?username=aymenhamrouni332-lang&show_icons=true&theme=radical)
+
+---
+*⚡ "Data is the new oil, but code is the engine."*
